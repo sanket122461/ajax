@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons for check marks -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        .course-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .social-icon {
+            font-size: 20px;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom,
+                    #000000 0%,
+                    #000000 40%,
+                    #00313f 80%,
+                    #00d0c6 100%);
+            padding: 80px 0;
+            width: 100%;
+        }
+
+
+        /* Original Social Media Colors */
+        .fa-google {
+            color: #DB4437;
+        }
+
+        /* Google Red */
+        .fa-facebook {
+            color: #1877F2;
+        }
+
+        /* Facebook Blue */
+        .fa-instagram {
+            color: #E4405F;
+        }
+
+        .fa-linkedin {
+            color: #000000;
+        }
+
+        /* LinkedIn Black */
+        .fa-youtube {
+            color: #FF0000;
+        }
+
+        /* YouTube Red */
+        .fa-x-twitter {
+            color: #000000;
+        }
+
+        /* Twitter/X Black */
+
+        /* Number color */
+        .rating-number {
+            color: white;
+            font-size: 18px;
+        }
+
+        /* Horizontal alignment fixes */
+        .rating-box {
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 576px) {
+            .social-icon {
+                font-size: 15px;
+            }
+
+            .rating-number {
+                font-size: 14px;
+            }
+        }
+
+        .play-btn-container {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.05);
+            position: relative;
+            animation: pulseGlow 2.2s infinite ease-in-out;
+        }
+
+        .play-btn {
+            width: 50px;
+            height: 50px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0px 0px 25px rgba(255, 255, 255, 0.5);
+        }
+
+        .play-btn i {
+            font-size: 28px;
+            color: orange;
+        }
+
+        /* 🔥 Glow Animation */
+        @keyframes pulseGlow {
+            0% {
+                box-shadow: 0 0 0px 0px rgba(255, 255, 255, 0.18);
+            }
+
+            50% {
+                box-shadow: 0 0 35px 15px rgba(255, 255, 255, 0.25);
+            }
+
+            100% {
+                box-shadow: 0 0 0px 0px rgba(255, 255, 255, 0.18);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="d-flex align-items-start hero-gradient text-white">
+        <div class="container">
+            <div class="row">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6">
+                    <h1 class="course-title fw-bold mb-4 w-100">Sap Training Institute</h1>
+
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>SAP Training Institute with
+                            Flexible Batches: Weekday, Weekend, and Fast-Track Options.</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Industry-Aligned Placement
+                            Assistance
+                            with Real-Time Project Implementation.</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Learn Core Modules: Master Data,
+                            Purchasing, Inventory Management, Invoice Verification, and Configuration.</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Participate in Practical Sessions
+                            and
+                            Live Case Studies Led by Certified SAP MM Professionals.</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Full Career Support: Resume
+                            Writing,
+                            Mock Interviews, and Job Placement Assistance.</li>
+                    </ul>
+
+                    <!-- RATINGS -->
+                    <div class="d-flex align-items-center flex-wrap rating-box">
+
+                        <div class="d-flex align-items-center">
+                            <span id="ratingNumber" class="fw-bold me-1" style="font-size:22px;">4.9</span>
+
+                            <div class="me-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                            </div>
+
+                            <span class="text-light small">(1,245 Reviews)</span>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-google social-icon me-1"></i>
+                            <span class="rating-number fw-bold">4.9</span>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-facebook social-icon me-1"></i>
+                            <span class="rating-number fw-bold">4.5</span>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-instagram social-icon me-1"></i>
+                            <span class="rating-number fw-bold">4.7</span>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-linkedin social-icon me-1"></i>
+                            <span class="rating-number fw-bold">4.8</span>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-youtube social-icon me-1"></i>
+                            <span class="rating-number fw-bold">4.6</span>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-x-twitter social-icon me-1"></i>
+                            <span class="rating-number fw-bold">4.4</span>
+                        </div>
+
+                    </div>
+
+                    <!-- VIDEO BUTTON -->
+                    <div class="video-wrapper d-flex align-items-center gap-3 mt-4">
+
+                        <button class="btn btn-lg btn-success">Placement Report</button>
+
+                        <div class="play-btn-container d-flex align-items-center">
+                            <div class="play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+
+                        <div class="text-white d-flex flex-column lh-1">
+                            <span>Watch</span>
+                            <strong>INTRO VIDEO</strong>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE FORM -->
+                <div class="col-lg-5 ms-auto mt-4 mt-lg-0">
+                    <div class="p-4 rounded" style="
+                    background: rgba(255, 255, 255, 0.15);
+                    backdrop-filter: blur(7px);
+                    border: 1px solid rgba(255, 255, 255, 0.25);
+                ">
+                        <h4 class="text-white mb-3 fw-bold">Enroll Now</h4>
+
+                        <form>
+                            <div class="mb-3">
+                                
+                                <input type="text" class="form-control" placeholder="Enter your full name">
+                            </div>
+
+                            <div class="mb-3">
+                                
+                                <input type="email" class="form-control" placeholder="Enter your email">
+                            </div>
+
+                            <div class="mb-3">
+                                
+                                <input type="text" class="form-control" placeholder="Enter mobile number">
+                            </div>
+
+                            <div class="mb-3">
+                                
+                                <select class="form-select">
+                                    <option>SAP MM</option>
+                                    <option>SAP FICO</option>
+                                    <option>SAP SD</option>
+                                    <option>SAP ABAP</option>
+                                    <option>SAP HANA</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                
+                                <textarea class="form-control" rows="3" placeholder="Write your message"></textarea>
+                            </div>
+
+                            <button class="btn btn-warning w-100 fw-bold">Submit</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let target = 4.9;
+        let duration = 1200;
+        let step = 0.1;
+        let current = 0;
+
+        let interval = setInterval(() => {
+            current = +(current + step).toFixed(1);
+            document.getElementById("ratingNumber").innerText = current;
+
+            if (current >= target) {
+                document.getElementById("ratingNumber").innerText = target;
+                clearInterval(interval);
+            }
+        }, duration * step);
+    </script>
+
+
+</body>
+
+</html>
